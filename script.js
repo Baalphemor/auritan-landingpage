@@ -1,10 +1,13 @@
-// Auritan Landing Page Scripts: 2W12 Dice App, Modals, Cookie Banner & Lead Capture
-// Powered by BAALPHEMOR GAMING (baalphemor-gaming.de / www.baalphemor.de)
+// Auritan.de — Lore, Avesmaps-Weltatlas, Balurea-Depesche & Rechts-Modals
+// Offizielle Welten-Enzyklopädie von BAALPHEMOR GAMING (baalphemor-gaming.de)
 
 const WAITLIST_API_URL = 'https://www.band-portal.de/api/waitlist'
 
 document.addEventListener('DOMContentLoaded', () => {
 
+  // ========================================================
+  // 1. HISTORISCHE LEADS SYNCHRONISIEREN & DEPESCHE-FORMULAR
+  // ========================================================
   async function syncHistoricalLeads() {
     try {
       const raw = localStorage.getItem('auritan_newsletter_leads')
@@ -45,112 +48,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   syncHistoricalLeads()
 
-  // ========================================================
-  // 1. INTERAKTIVE WÜRFEL-APP: 2W12 VS. VERTEIDIGUNG 8, 12, 14
-  // ========================================================
-  const rollBtn = document.getElementById('roll-action-btn')
-  const die1Box = document.getElementById('die-1')
-  const die2Box = document.getElementById('die-2')
-  const die1Val = document.getElementById('die-1-val')
-  const die2Val = document.getElementById('die-2-val')
-  const totalVal = document.getElementById('dice-total-val')
-
-  const outcome8 = document.getElementById('outcome-8')
-  const outcome12 = document.getElementById('outcome-12')
-  const outcome14 = document.getElementById('outcome-14')
-
-  function rollDie(sides) {
-    return Math.floor(Math.random() * sides) + 1
-  }
-
-  // Auritan Regel-Auswertung für einen spezifischen Verteidigungswert
-  function evaluateDefense(sum, vt, isCrit, isFumble) {
-    const hit = sum >= vt
-    const margin = sum - vt
-    // Auritan-Kanon: EG_THRESHOLD = 4 (Pro volle 4 Punkte Differenz +1 EG)
-    const eg = hit ? Math.floor(Math.max(0, margin) / 4) : 0
-
-    let statusText = hit ? '✅ Probe Gelingt' : '❌ Abgewehrt'
-    let statusClass = hit ? 'is-hit' : 'is-miss'
-
-    let hint = ''
-    if (isFumble) {
-      statusText = '☠️ Patzer'
-      statusClass = 'is-miss'
-      hint = 'Dramatischer Fehlschlag (Doppel-1)!'
-    } else if (isCrit) {
-      statusText = '💥 Kritischer Erfolg'
-      statusClass = 'is-hit'
-      hint = 'Epischer Volltreffer (Doppel-12)! Maximale Wirkung.'
-    } else if (hit) {
-      if (eg >= 2) hint = '⚔️ Verheerender Durchschlag (+2 EG Bonusschaden)!'
-      else if (eg === 1) hint = '⚔️ Starker Treffer (+1 EG Zusatzwirkung)'
-      else hint = '🗡️ Regulärer Treffer (volle Grundwirkung)'
-    } else {
-      if (margin >= -2) hint = '🛡️ Knappe Parade des Verteidigers'
-      else hint = '🛡️ Klinge gleitet wirkungslos an Panzerung ab'
-    }
-
-    const marginDisplay = margin >= 0 ? `+${margin}` : `${margin}`
-
-    return `
-      <div class="outcome-status ${statusClass}">${statusText}</div>
-      <div class="outcome-margin">Wurf <strong>${sum}</strong> vs VT ${vt} (Differenz: ${marginDisplay})</div>
-      <div class="outcome-eg">
-        <span class="eg-number">${hit ? (eg > 0 ? '+' + eg : '0') : '0'}</span>
-        <span class="eg-text">Erfolgsgrad${eg === 1 ? '' : 'e'} (EG)</span>
-      </div>
-      <div class="outcome-hint">${hint}</div>
-    `
-  }
-
-  function runDiceRoll() {
-    if (!rollBtn) return
-
-    // Buttons sperren während des Würfelns
-    rollBtn.disabled = true
-    die1Box.classList.add('is-rolling')
-    die2Box.classList.add('is-rolling')
-
-    // Würfel-App Taumel-Animation: Zufallszahlen flackern
-    let rollInterval = setInterval(() => {
-      die1Val.textContent = rollDie(12)
-      die2Val.textContent = rollDie(12)
-    }, 60)
-
-    setTimeout(() => {
-      clearInterval(rollInterval)
-
-      // Endgültige Würfelwürfe
-      const d1 = rollDie(12)
-      const d2 = rollDie(12)
-      const sum = d1 + d2
-      const isCrit = (d1 === 12 && d2 === 12)
-      const isFumble = (d1 === 1 && d2 === 1)
-
-      die1Val.textContent = d1
-      die2Val.textContent = d2
-      totalVal.textContent = sum
-
-      die1Box.classList.remove('is-rolling')
-      die2Box.classList.remove('is-rolling')
-
-      // Auswertung gegen die 3 Verteidigungswerte (8, 12, 14)
-      if (outcome8) outcome8.innerHTML = evaluateDefense(sum, 8, isCrit, isFumble)
-      if (outcome12) outcome12.innerHTML = evaluateDefense(sum, 12, isCrit, isFumble)
-      if (outcome14) outcome14.innerHTML = evaluateDefense(sum, 14, isCrit, isFumble)
-
-      rollBtn.disabled = false
-    }, 600)
-  }
-
-  if (rollBtn) {
-    rollBtn.addEventListener('click', runDiceRoll)
-  }
-
-  // ========================================================
-  // 2. LEAD-FORMULAR (2 OPTIONEN & JANUAR 2027 HINWEIS)
-  // ========================================================
   const signupForm = document.getElementById('signup-form')
   const emailInput = document.getElementById('email-input')
   const nameInput = document.getElementById('name-input')
@@ -159,22 +56,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const optNewsletter = document.getElementById('opt-newsletter')
   const optTester = document.getElementById('opt-tester')
   const feedback = document.getElementById('lead-feedback')
-  const auritanDiscordBtn = document.getElementById('auritan-discord-request-btn')
-
-  if (auritanDiscordBtn) {
-    auritanDiscordBtn.addEventListener('click', () => {
-      try {
-        const u = new URL('https://www.baalphemor.de/discord/')
-        u.searchParams.set('world', 'gaming')
-        u.searchParams.set('from', 'auritan.de')
-        const n = nameInput ? nameInput.value.trim() : ''
-        const m = emailInput ? emailInput.value.trim() : ''
-        if (n) u.searchParams.set('name', n)
-        if (m) u.searchParams.set('email', m)
-        auritanDiscordBtn.href = u.toString()
-      } catch (_) {}
-    })
-  }
 
   if (signupForm && emailInput && feedback) {
     signupForm.addEventListener('submit', async (e) => {
@@ -190,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const wantsTester = optTester ? optTester.checked : true
 
       const interests = []
-      if (wantsNewsletter) interests.push('Newsletter (Auritan-Depesche)')
+      if (wantsNewsletter) interests.push('Newsletter (Balurea-Depesche)')
       if (wantsTester) interests.push('Interesse als Tester (Frühe Alpha ab 2027)')
 
       const submitBtn = signupForm.querySelector('button[type="submit"]')
@@ -239,13 +120,12 @@ document.addEventListener('DOMContentLoaded', () => {
         console.warn('LocalStorage nicht beschreibbar:', err)
       }
 
-      let optionsListText = interests.length > 0 ? interests.join(' & ') : 'Allgemeines Interesse'
+      const optionsListText = interests.length > 0 ? interests.join(' & ') : 'Allgemeines Interesse'
       const relayHint = apiSuccess
-        ? ' Deine Vormerkung wurde sicher an unser Team übermittelt.'
+        ? ' Deine Eintragung wurde sicher an unser Team übermittelt.'
         : ' Dein Eintrag ist lokal gesichert — wir synchronisieren ihn, sobald die Verbindung steht.'
 
-      const dcUrl = `https://www.baalphemor.de/discord/?world=gaming&from=auritan.de&name=${encodeURIComponent(name)}&email=${encodeURIComponent(email)}`
-      feedback.innerHTML = `⚔️ <strong>Vormerkung erfolgreich:</strong> Deine Adresse (<em>${email}</em>) ist eingetragen für: <strong>${optionsListText}</strong>.${relayHint}<br>Mit einer frühen Alpha ist ab <strong>2027</strong> zu rechnen. Du wirst rechtzeitig benachrichtigt!<div style="margin-top:12px;"><a href="${dcUrl}" target="_blank" rel="noopener noreferrer" class="btn-discord-request"><span>🛡️ Beitritt zur Discord Community anfragen</span><span class="btn-arrow">➔</span></a></div>`
+      feedback.innerHTML = `📜 <strong>Eintragung erfolgreich:</strong> Deine Adresse (<em>${email}</em>) ist vorgemerkt für: <strong>${optionsListText}</strong>.${relayHint}<br>Neue Chronik-Kapitel erscheinen laufend; mit einer frühen Alpha des Spiels Auritan ist ab <strong>2027</strong> zu rechnen.`
       feedback.className = 'lead-feedback is-success'
       feedback.style.display = 'block'
       emailInput.value = ''
@@ -261,6 +141,98 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ========================================================
+  // 2. INTERAKTIVER AVESMAPS-WELTATLAS (data-map-src) & SCHAUPLÄTZE
+  // ========================================================
+  const mapButtons = Array.from(document.querySelectorAll('.atlas-switch-btn[data-map-src]'))
+  const atlasImg = document.getElementById('atlas-map-img')
+  const atlasTitle = document.getElementById('atlas-map-title')
+  const atlasScale = document.getElementById('atlas-map-scale')
+  const atlasCaption = document.getElementById('atlas-map-caption')
+  const atlasCanvasWrap = document.getElementById('atlas-canvas-wrap')
+  const atlasZoomBtn = document.getElementById('atlas-zoom-btn')
+
+  const zoomModalImg = document.getElementById('modal-map-zoom-img')
+  const zoomModalTitle = document.getElementById('modal-map-zoom-title')
+  const zoomModalCaption = document.getElementById('modal-map-zoom-caption')
+
+  function activateMapButton(targetBtn, shouldScrollToAtlas = false) {
+    if (!targetBtn || !atlasImg) return
+
+    const nextSrc = targetBtn.getAttribute('data-map-src')
+    const nextAlt = targetBtn.getAttribute('data-map-alt') || ''
+    const nextTitle = targetBtn.getAttribute('data-map-title') || ''
+    const nextScale = targetBtn.getAttribute('data-map-scale') || ''
+    const nextCaption = targetBtn.getAttribute('data-map-caption') || ''
+
+    mapButtons.forEach((btn) => {
+      const active = btn === targetBtn
+      btn.classList.toggle('is-active', active)
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false')
+    })
+
+    if (atlasImg.getAttribute('src') !== nextSrc) {
+      atlasImg.classList.add('is-switching')
+      setTimeout(() => {
+        atlasImg.setAttribute('src', nextSrc)
+        atlasImg.setAttribute('alt', nextAlt)
+        if (atlasTitle) atlasTitle.textContent = nextTitle
+        if (atlasScale) atlasScale.textContent = nextScale
+        if (atlasCaption) atlasCaption.textContent = nextCaption
+        atlasImg.classList.remove('is-switching')
+      }, 130)
+    } else {
+      if (atlasTitle) atlasTitle.textContent = nextTitle
+      if (atlasScale) atlasScale.textContent = nextScale
+      if (atlasCaption) atlasCaption.textContent = nextCaption
+    }
+
+    if (shouldScrollToAtlas) {
+      const atlasSection = document.getElementById('atlas')
+      if (atlasSection) {
+        atlasSection.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      }
+    }
+  }
+
+  mapButtons.forEach((btn) => {
+    btn.addEventListener('click', () => activateMapButton(btn, false))
+  })
+
+  // Klickbare Schauplatz- & Regionen-Karten
+  const regionCards = Array.from(document.querySelectorAll('[data-region-card]'))
+  function selectRegionCard(card, scrollMapIntoView = false) {
+    if (!card) return
+    regionCards.forEach((c) => {
+      const selected = c === card
+      c.classList.toggle('is-selected', selected)
+      c.setAttribute('aria-expanded', selected ? 'true' : 'false')
+    })
+    const targetMapKey = card.getAttribute('data-target-map')
+    if (targetMapKey) {
+      const matchingBtn = mapButtons.find((b) => b.getAttribute('data-map-key') === targetMapKey)
+      if (matchingBtn) {
+        activateMapButton(matchingBtn, scrollMapIntoView)
+      }
+    }
+  }
+
+  regionCards.forEach((card) => {
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('a')) return
+      const clickedFocusBtn = Boolean(e.target.closest('[data-focus-map]'))
+      selectRegionCard(card, clickedFocusBtn)
+    })
+
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        if (e.target.closest('a, button')) return
+        e.preventDefault()
+        selectRegionCard(card, false)
+      }
+    })
+  })
+
+  // ========================================================
   // 3. MOBILE MENU DRAWER
   // ========================================================
   const mobileBtn = document.getElementById('mobile-menu-btn')
@@ -271,7 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
       mobileDrawer.classList.toggle('is-open')
     })
 
-    mobileDrawer.querySelectorAll('.mobile-link').forEach(link => {
+    mobileDrawer.querySelectorAll('.mobile-link').forEach((link) => {
       link.addEventListener('click', () => {
         mobileDrawer.classList.remove('is-open')
       })
@@ -279,7 +251,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ========================================================
-  // 4. MODALS (IMPRESSUM, DATENSCHUTZ, DISCLAIMER, WIKI)
+  // 4. MODALS (IMPRESSUM, DATENSCHUTZ, DISCLAIMER, ARCHIV & KARTE)
   // ========================================================
   function openModal(modalId) {
     const modal = document.getElementById(modalId)
@@ -296,7 +268,30 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  document.querySelectorAll('.modal-trigger').forEach(trigger => {
+  function openMapLightbox() {
+    if (!atlasImg || !zoomModalImg) return
+    zoomModalImg.setAttribute('src', atlasImg.getAttribute('src') || 'assets/kappland_avesmaps_lore.jpg')
+    zoomModalImg.setAttribute('alt', atlasImg.getAttribute('alt') || 'Weltatlas Balurea')
+    if (zoomModalTitle && atlasTitle) zoomModalTitle.textContent = atlasTitle.textContent
+    if (zoomModalCaption && atlasCaption) zoomModalCaption.textContent = atlasCaption.textContent
+    openModal('modal-map-zoom')
+  }
+
+  if (atlasZoomBtn) {
+    atlasZoomBtn.addEventListener('click', openMapLightbox)
+  }
+
+  if (atlasCanvasWrap) {
+    atlasCanvasWrap.addEventListener('click', openMapLightbox)
+    atlasCanvasWrap.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault()
+        openMapLightbox()
+      }
+    })
+  }
+
+  document.querySelectorAll('.modal-trigger').forEach((trigger) => {
     trigger.addEventListener('click', (e) => {
       e.preventDefault()
       const targetId = trigger.getAttribute('data-modal')
@@ -304,30 +299,22 @@ document.addEventListener('DOMContentLoaded', () => {
     })
   })
 
-  document.querySelectorAll('.open-privacy-link').forEach(el => {
+  document.querySelectorAll('.open-privacy-link').forEach((el) => {
     el.addEventListener('click', (e) => {
       e.preventDefault()
       openModal('modal-datenschutz')
     })
   })
 
-  const wikiTriggers = [
-    document.getElementById('nav-wiki-btn'),
-    document.getElementById('mobile-wiki-btn'),
-    document.getElementById('wiki-teaser-btn'),
-    ...document.querySelectorAll('.open-wiki-modal-link')
-  ]
+  const wikiTeaserBtn = document.getElementById('wiki-teaser-btn')
+  if (wikiTeaserBtn) {
+    wikiTeaserBtn.addEventListener('click', (e) => {
+      e.preventDefault()
+      openModal('modal-wiki-notice')
+    })
+  }
 
-  wikiTriggers.forEach(btn => {
-    if (btn) {
-      btn.addEventListener('click', (e) => {
-        e.preventDefault()
-        openModal('modal-wiki-notice')
-      })
-    }
-  })
-
-  document.querySelectorAll('.modal-overlay').forEach(modal => {
+  document.querySelectorAll('.modal-overlay').forEach((modal) => {
     const closeBtn = modal.querySelector('.modal-close')
     if (closeBtn) {
       closeBtn.addEventListener('click', () => closeModal(modal))
@@ -349,7 +336,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      document.querySelectorAll('.modal-overlay.is-open').forEach(modal => {
+      document.querySelectorAll('.modal-overlay.is-open').forEach((modal) => {
         closeModal(modal)
       })
     }
@@ -375,9 +362,9 @@ document.addEventListener('DOMContentLoaded', () => {
   function saveConsent(level) {
     try {
       const consentData = {
-        level: level,
+        level,
         timestamp: new Date().toISOString(),
-        version: '1.1'
+        version: '1.2'
       }
       localStorage.setItem('auritan_cookie_consent', JSON.stringify(consentData))
     } catch (e) {

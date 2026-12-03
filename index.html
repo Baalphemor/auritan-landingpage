@@ -3,48 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Auritan — Dark Fantasy Universum & Rollenspiel | Powered by BAALPHEMOR GAMING</title>
-  <meta name="description" content="Auritan ist das düstere Dark-Fantasy-Universum von BAALPHEMOR GAMING — Heimat taktischer Rollenspiele mit 2W12-Glockenkurve, Flottenschlachten und Strategie.">
-  <meta name="keywords" content="Auritan, Auritan Vanguard, BAALPHEMOR, BAALPHEMOR GAMING, Dark Fantasy, 2W12, Taktik, Echtzeitstrategie, Strategie">
-  
+  <title>Auritan — Die Welt von Balurea, Weltatlas &amp; Chroniken | BAALPHEMOR GAMING</title>
+  <meta name="description" content="Tauche ein in die düstere Dark-Fantasy-Welt von Auritan und den Kontinent Balurea: Interaktiver Avesmaps-Weltatlas, Herzogtum Kappland, Völker, Hörbuch-Chroniken und die Balurea-Depesche.">
+  <meta name="keywords" content="Auritan, Balurea, Kappland, BAALPHEMOR, BAALPHEMOR GAMING, Dark Fantasy, Weltatlas, Lore, Hörbuch, Hogrur, Rollenspiel">
+
   <!-- Open Graph / Meta -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://auritan.de">
-  <meta property="og:title" content="Auritan — Dark Fantasy Universum & Rollenspiel">
-  <meta property="og:description" content="Düsteres Dark-Fantasy-Universum & taktisches Rollenspiel mit 2W12-Glockenkurve. Mit einer frühen Alpha ist ab 2027 zu rechnen!">
+  <meta property="og:title" content="Auritan — Die Welt von Balurea, Weltatlas &amp; Chroniken">
+  <meta property="og:description" content="Düstere Dark-Fantasy-Chronik zwischen befestigten Grenz-Herbergen, dem Nebelfjord, wandernden Kraftlinien und uralten Gewölben auf dem Kontinent Balurea.">
   <meta property="og:image" content="assets/meta_cover_banner_v2.jpg">
 
   <link rel="icon" type="image/png" href="assets/auritan_logo.png">
-  <link rel="stylesheet" href="style.css?v=20261027_dc1">
-  
-  <!-- Google Fonts: Cinzel für Grimdark-Epik, Oswald für Markantes, Inter für Lesbarkeit -->
+  <link rel="stylesheet" href="style.css?v=20261127_fluff1">
+
+  <!-- Lokale Schriften: Cinzel für Epik, Oswald für Markantes, Inter für Lesbarkeit -->
   <link rel="stylesheet" href="assets/fonts/fonts.css">
 </head>
-<body>
+<body id="top">
 
   <!-- Navigation -->
   <header class="site-header">
     <div class="nav-container">
-      <a href="#" class="brand-logo" title="Auritan Home">
+      <a href="#top" class="brand-logo" title="Auritan — Nach oben">
         <img src="assets/auritan_wordmark_master.png" alt="AURITAN" class="brand-wordmark-nav">
       </a>
 
-      <nav class="nav-links">
-        <a href="#features">Universum</a>
-        <a href="#simulator">2W12 Probe</a>
-        <a href="#welt">Welt Auritan</a>
-        <a href="#" id="nav-wiki-btn" class="nav-wiki-link" title="Archive noch versiegelt">
-          📜 Wiki & Chronik <span class="badge-soon">In Kürze</span>
-        </a>
-        <a href="https://baalphemor-gaming.de" target="_blank" rel="noopener" class="nav-balphemor-pill" title="Besuche das BAALPHEMOR GAMING Portal baalphemor-gaming.de">
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="#atlas">Weltkarte Balurea</a>
+        <a href="#regionen">Regionen &amp; Schauplätze</a>
+        <a href="#voelker">Völker &amp; Mächte</a>
+        <a href="#chroniken">Hörbücher &amp; Depesche</a>
+        <a href="https://baalphemor-gaming.de/regeln/" target="_blank" rel="noopener" class="nav-gold-bridge-pill" title="Würfelregeln, 2W12-Simulator &amp; Spiel-Assets auf BAALPHEMOR GAMING">
           <img src="assets/balphemor_shield.png" alt="BAALPHEMOR" class="nav-pill-shield">
-          <span>BAALPHEMOR GAMING</span>
+          <span>Regeln &amp; Spiel-Assets ↗</span>
         </a>
-        <a href="#alpha" class="nav-btn-highlight">Tester & News</a>
       </nav>
 
       <!-- Mobile Hamburger -->
-      <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Menü öffnen">
+      <button type="button" class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Menü öffnen">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -52,32 +49,32 @@
 
   <!-- Mobile Drawer -->
   <div class="mobile-drawer" id="mobile-drawer">
-    <nav class="mobile-nav-links">
-      <a href="#features" class="mobile-link">Universum</a>
-      <a href="#simulator" class="mobile-link">2W12 Probe</a>
-      <a href="#welt" class="mobile-link">Welt Auritan</a>
-      <a href="#" class="mobile-link" id="mobile-wiki-btn">📜 Wiki & Chronik (In Kürze)</a>
-      <a href="https://baalphemor-gaming.de" target="_blank" rel="noopener" class="mobile-link balphemor-special">
-        <img src="assets/balphemor_shield.png" alt="BAALPHEMOR" style="width:22px; vertical-align:middle; margin-right:8px;">
-        Powered by BAALPHEMOR GAMING (baalphemor-gaming.de)
+    <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+      <a href="#atlas" class="mobile-link">🗺️ Weltkarte Balurea</a>
+      <a href="#regionen" class="mobile-link">🏰 Regionen &amp; Schauplätze</a>
+      <a href="#voelker" class="mobile-link">⚔️ Völker &amp; Mächte</a>
+      <a href="#chroniken" class="mobile-link">🎧 Hörbücher &amp; Depesche</a>
+      <a href="https://baalphemor-gaming.de/regeln/" target="_blank" rel="noopener" class="mobile-link mobile-gold-pill">
+        <img src="assets/balphemor_shield.png" alt="BAALPHEMOR" class="mobile-pill-shield">
+        <span>Regeln &amp; Spiel-Assets ↗</span>
       </a>
-      <a href="#alpha" class="btn-primary mobile-link" style="text-align:center; margin-top:12px;">Tester werden / Newsletter</a>
-      <a href="https://www.baalphemor.de/discord/?world=gaming&amp;from=auritan.de" target="_blank" rel="noopener noreferrer" class="btn-discord-request mobile-link" style="justify-content:center; margin-top:6px;">
-        <span>🛡️ Beitritt zur Discord Community anfragen</span>
-        <span class="btn-arrow">➔</span>
+      <a href="https://baalphemor-gaming.de/shop/" target="_blank" rel="noopener" class="mobile-link">
+        🎲 Zum 2D- &amp; 3D-Asset-Shop (BAALPHEMOR GAMING) ↗
       </a>
+      <a href="#depesche" class="btn-primary mobile-link" style="text-align:center; margin-top:8px;">Balurea-Depesche abonnieren</a>
     </nav>
   </div>
 
   <main>
-    <!-- Hero Section -->
+    <!-- ========================================================
+         HERO SECTION: DIE WELT VON AURITAN — KONTINENT BALUREA
+         ======================================================== -->
     <section class="hero-section">
-      <div class="hero-backdrop"></div>
       <div class="hero-overlay"></div>
-      
+
       <!-- Dezentes, seitliches BAALPHEMOR Siegel -->
-      <aside class="side-balphemor-badge" aria-label="Dachmarke BAALPHEMOR">
-        <a href="https://baalphemor-gaming.de" target="_blank" rel="noopener" class="side-badge-inner" title="Zum Spieleportal baalphemor-gaming.de">
+      <aside class="side-balphemor-badge" aria-label="Dachmarke BAALPHEMOR GAMING">
+        <a href="https://baalphemor-gaming.de" target="_blank" rel="noopener" class="side-badge-inner" title="Zum Spiele- und Tisch-Portal baalphemor-gaming.de">
           <img src="assets/balphemor_shield.png" alt="BAALPHEMOR Siegel" class="side-badge-shield">
           <div class="side-badge-text">
             <span class="side-badge-prefix">POWERED BY</span>
@@ -89,10 +86,9 @@
 
       <div class="hero-content">
         <div class="hero-status-pill">
-          <span class="status-dot"></span> Pre-Launch Phase · Mit einer frühen Alpha ist ab 2027 zu rechnen
+          <span class="status-dot"></span> Welten-Enzyklopädie &amp; Atlas · Kontinent Balurea (100 % Original-IP)
         </div>
 
-        <!-- Losgelöster grafischer PNG-Schriftzug -->
         <div class="hero-branding-block">
           <div class="hero-wordmark-wrap">
             <img src="assets/auritan_wordmark_master.png" alt="AURITAN" class="hero-wordmark-img">
@@ -100,22 +96,28 @@
         </div>
 
         <h1 class="hero-title">
-          Schluss mit Würfel-Zufallsfrust.<br>
-          <span class="text-gold">Wahre Taktik in den Schatten von Auritan.</span>
+          Die Welt von Auritan —<br>
+          <span class="text-gold">Kontinent Balurea</span>
         </h1>
 
         <p class="hero-lead">
-          Willkommen in der düsteren Dark-Fantasy-Welt von <strong>Auritan</strong> — dem gemeinsamen Universum der Spiele von <a href="https://baalphemor-gaming.de" target="_blank" rel="noopener"><strong>BAALPHEMOR GAMING</strong></a>. 
-          Kein W20-Chaos, keine Frust-Patzer im entscheidenden Moment — sondern planbare Taktik durch eine mathematisch balancierte <strong>2W12-Glockenkurve</strong>.
+          Eine düstere Dark-Fantasy-Chronik zwischen befestigten Grenz-Herbergen, dem sturmgrauen Nebelfjord, langsam wandernden Kraftlinien und uralten Gewölben.
+          <strong>Auritan.de</strong> widmet sich ganz den Karten, Schauplätzen und Überlieferungen Balureas — für alle Würfelregeln, VTT-Karten und 3D-Druck-Gebäude verweist diese Chronik direkt auf <a href="https://baalphemor-gaming.de/regeln/" target="_blank" rel="noopener"><strong>BAALPHEMOR GAMING ↗</strong></a>.
         </p>
 
-        <!-- Primary Lead Capture Box mit 2 Optionen & 2027 Hinweis -->
-        <div class="lead-box" id="alpha">
+        <div class="hero-quick-jumps">
+          <a href="#atlas" class="btn-secondary btn-sm">🗺️ Weltatlas Balurea erkunden ↓</a>
+          <a href="#voelker" class="btn-secondary btn-sm">🛡️ Hogrur &amp; Oktart-Lore ↓</a>
+          <a href="https://baalphemor-gaming.de/hoerbuecher/auritan/" target="_blank" rel="noopener" class="btn-secondary btn-sm">🎧 Hörbücher anhören ↗</a>
+        </div>
+
+        <!-- Newsletter- & Depesche-Formular (#signup-form bleibt voll funktionsfähig) -->
+        <div class="lead-box" id="depesche">
           <div class="lead-box-header">
-            <h3>📬 Werde Teil von Auritan</h3>
-            <p>Wähle deine Interessensgebiete und erhalte Entwicklungs-Updates sowie die Einladung zu den ersten Testrunden.</p>
+            <h3>📬 Die Balurea-Depesche &amp; Alpha-Vormerkung</h3>
+            <p>Erhalte neue Chronik-Einträge, Karten-Aufschlüsse und Artworks aus Balurea sowie die Einladung zu geschlossenen Spielrunden von Auritan.</p>
           </div>
-          
+
           <form class="lead-form" id="signup-form">
             <div class="lead-input-row">
               <div class="lead-input-fields">
@@ -124,24 +126,23 @@
               </div>
               <input type="text" name="website" id="hp-website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px; opacity:0; pointer-events:none;">
               <button type="submit" class="btn-primary">
-                <span>Vormerken</span>
+                <span>Eintragen</span>
                 <span class="btn-arrow">➔</span>
               </button>
             </div>
 
             <div class="lead-intro-note-wrap">
-              <label for="intro-note-input" class="lead-intro-note-label">💬 <strong>Kurz zu dir (optional):</strong> Wer bist du, wie hast du Auritan gefunden und was interessiert dich an dem Projekt?</label>
-              <textarea id="intro-note-input" rows="2" maxlength="1000" placeholder="Alles optional — z. B. wer du bist, wie du auf Auritan gestoßen bist und was dich am Projekt besonders interessiert ..."></textarea>
+              <label for="intro-note-input" class="lead-intro-note-label">💬 <strong>Kurz zu dir (optional):</strong> Was fasziniert dich an Balurea — Weltkarten, Hörbücher, Tisch-Rollenspiel oder das kommende Spiel?</label>
+              <textarea id="intro-note-input" rows="2" maxlength="1000" placeholder="Alles optional — z. B. wie du auf Auritan gestoßen bist und welche Regionen oder Geschichten dich besonders interessieren ..."></textarea>
             </div>
 
-            <!-- Die beiden Auswahl-Optionen -->
             <div class="lead-options-grid">
               <label class="lead-option-label">
                 <input type="checkbox" id="opt-newsletter" name="lead_interests" value="newsletter" checked>
                 <span class="custom-checkbox"></span>
                 <span class="option-content">
-                  <strong>1. Newsletter</strong>
-                  <span class="option-desc">Entwickler-Depesche aus Auritan mit Lore, Artworks & Mechanics</span>
+                  <strong>1. Balurea-Depesche (Newsletter)</strong>
+                  <span class="option-desc">Neue Weltkarten, Lore-Kapitel, Hörbuch-Folgen &amp; Einblicke</span>
                 </span>
               </label>
 
@@ -149,30 +150,20 @@
                 <input type="checkbox" id="opt-tester" name="lead_interests" value="tester" checked>
                 <span class="custom-checkbox"></span>
                 <span class="option-content">
-                  <strong>2. Interesse als Tester</strong>
-                  <span class="option-desc">Zugang zu Closed-Playtests & direktes Entwickler-Feedback</span>
+                  <strong>2. Interesse als Spieltester</strong>
+                  <span class="option-desc">Zugang zu geschlossenen Testrunden &amp; Entwickler-Feedback</span>
                 </span>
               </label>
             </div>
 
-            <!-- Klarer Zeitplan-Hinweis -->
             <div class="tester-timeline-notice">
               <span class="notice-icon">⏳</span>
-              <span class="notice-text"><strong>Wichtiger Hinweis:</strong> Mit einer frühen Alpha ist ab <strong>2027</strong> zu rechnen.</span>
-            </div>
-
-            <div class="lead-discord-cta-row">
-              <a href="https://www.baalphemor.de/discord/?world=gaming&amp;from=auritan.de" target="_blank" rel="noopener noreferrer" id="auritan-discord-request-btn" class="btn-discord-request">
-                <span class="discord-btn-shield">🛡️</span>
-                <span>Beitritt zur Discord Community anfragen</span>
-                <span class="btn-arrow">➔</span>
-              </a>
-              <span class="lead-discord-hint">Geschützter Community-Server · Persönlicher 1×-Einmallink gegen Spam-Bots</span>
+              <span class="notice-text"><strong>Zeitplan zum Videospiel Auritan:</strong> Mit einer frühen Alpha ist ab <strong>2027</strong> zu rechnen — Karten, Hörbücher und Spieltisch-Schauplätze wachsen bereits laufend.</span>
             </div>
           </form>
 
           <p class="lead-footnote">
-            🔒 100 % vertraulich & werbefrei · Jederzeit mit 1 Klick widerrufbar · Siehe <a href="#" class="open-privacy-link">Datenschutzerklärung</a>.
+            🔒 100 % vertraulich &amp; werbefrei · Jederzeit mit 1 Klick widerrufbar · Siehe <a href="#modal-datenschutz" class="open-privacy-link">Datenschutzerklärung</a>.
           </p>
           <div class="lead-feedback" id="lead-feedback" role="alert" aria-live="polite"></div>
         </div>
@@ -183,191 +174,328 @@
     <section class="cinematic-showcase">
       <div class="section-container">
         <div class="showcase-frame">
-          <img src="assets/meta_cover_banner_v2.jpg" alt="Auritan Dark Fantasy Banner" class="showcase-banner-img">
+          <img src="assets/meta_cover_banner_v2.jpg" alt="Düstere Grenzmark auf dem Kontinent Balurea" class="showcase-banner-img">
           <div class="showcase-caption">
-            <p class="quote-text">„In den tiefen Schatten Auritans zählt kein Glück — nur deine Klinge, dein Glaube und deine Taktik.“</p>
-            <span class="quote-author">— Gideon von Spitzbach, Großinquisitor</span>
+            <p class="quote-text">„Solange im Gebrochenen Joch noch Torf auf dem Rost glimmt und der Schmiedehammer klingt, gehört diese Straße den Lebenden — doch jenseits der Furt beginnt das alte Land.“</p>
+            <span class="quote-author">— Aus den Wachbüchern der Kappländer Wegwacht</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Die 2 Kern-Säulen (ohne generelles Hex-Panel, da nicht alle Auritan-Systeme Hexfelder nutzen) -->
-    <section class="features-section" id="features">
+    <!-- ========================================================
+         SEKTION #atlas: INTERAKTIVER AVESMAPS-WELTATLAS
+         ======================================================== -->
+    <section class="atlas-section" id="atlas">
       <div class="section-container">
         <div class="section-header">
-          <p class="section-kicker">Das Spielkonzept & Universum</p>
-          <h2>Eine neue Ära des taktischen Spielens</h2>
-          <p class="section-lead">Warum Auritan als gemeinsame Welt und Ideenschmiede neue Maßstäbe für Taktiker und Dark-Fantasy-Liebhaber setzt.</p>
+          <p class="section-kicker">Kartografie &amp; Topografie</p>
+          <h2>Weltatlas von Balurea</h2>
+          <p class="section-lead">
+            Wechsle zwischen der detaillierten Grenzmark-Karte des Herzogtums Kappland im Südwesten und dem vollständigen Kontinental-Relief von ganz Balurea (~2.800 km Ausdehnung).
+          </p>
         </div>
 
-        <div class="features-grid-2">
-          <article class="feature-card">
-            <div class="feature-icon">🎲</div>
-            <h3>Die 2W12-Glockenkurve</h3>
-            <p>
-              Beim klassischen 1W20 hat jeder Wert dieselbe 5 %-Chance — reines Chaos. <strong>2W12 (2–24)</strong> bildet in unserem Rollenspiel-System eine harmonische Glockenkurve mit dem Gipfel bei 13. Gute Vorbereitung und kluge Positionierung entscheiden das Gefecht, nicht blindes Würfelglück.
-            </p>
-          </article>
+        <!-- Interaktiver Karten-Umschalter -->
+        <div class="atlas-viewer-shell">
+          <div class="atlas-toolbar">
+            <div class="atlas-switcher" role="group" aria-label="Kartenansicht wählen">
+              <button
+                type="button"
+                class="atlas-switch-btn is-active"
+                data-map-key="kappland"
+                data-map-src="assets/kappland_avesmaps_lore.jpg"
+                data-map-alt="Detailkarte: Herzogtum Kappland, Hügellande, Altenstein, Lichtwacht, Zum Gebrochenen Joch und Insel Runtla"
+                data-map-title="Detailkarte: Herzogtum Kappland &amp; Insel Runtla"
+                data-map-scale="Südwest-Balurea · Hügellande, Lichtwacht &amp; Grenzstraße"
+                data-map-caption="Die südwestliche Grenzmark von West-Balurea: Von der Stapelrechts-Stadt Altenstein in den windigen Hügellanden zieht sich die befestigte Höhenstraße über das Ordensstift Lichtwacht bis zum Wehrgasthof »Zum Gebrochenen Joch« am östlichen Flussübergang — während draußen im offenen Meer die Felseninsel Runtla wacht."
+                aria-pressed="true"
+              >
+                <span class="switch-icon">🧭</span>
+                <span>Detailkarte: Herzogtum Kappland &amp; Runtla</span>
+              </button>
 
-          <article class="feature-card highlight-card">
-            <div class="feature-icon">🏰</div>
-            <h3>Neue Marke & Großes Universum</h3>
-            <p>
-              <strong>Auritan ist das gemeinsame Dark-Fantasy-Universum von BAALPHEMOR GAMING:</strong> Rund um die facettenreiche Hintergrundwelt <em>Auritan</em> entstehen verschiedene eigenständige Spiele — vom taktischen Squad-Rollenspiel über Flottenschlachten bis hin zu Echtzeit- und Aufbaustrategie auf <a href="https://baalphemor-gaming.de" target="_blank" rel="noopener"><strong>baalphemor-gaming.de</strong></a>.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Interaktiver Würfel-App Simulator: Rollende 2W12 vs 3 Verteidigungswerte 8, 12, 14 -->
-    <section class="simulator-section" id="simulator">
-      <div class="section-container">
-        <div class="section-header">
-          <p class="section-kicker">Interaktive Würfel-App</p>
-          <h2>2W12 Probe gegen Verteidigung: Teste die Erfolgsgrade</h2>
-          <p class="section-lead">Lass die beiden W12 rollen und beobachte, wie deine Probe gleichzeitig gegen 3 typische Verteidigungswerte (8, 12 und 14) abschneidet.</p>
-        </div>
-
-        <div class="dice-app-container">
-          <!-- Roll Area mit rollenden Würfeln -->
-          <div class="dice-stage">
-            <div class="dice-pair" id="dice-pair">
-              <!-- Würfel 1 -->
-              <div class="die-3d-box" id="die-1">
-                <div class="die-inner">
-                  <span class="die-face-label">W12 #1</span>
-                  <span class="die-val" id="die-1-val">7</span>
-                </div>
-              </div>
-              <!-- Plus Zeichen -->
-              <div class="dice-plus">+</div>
-              <!-- Würfel 2 -->
-              <div class="die-3d-box" id="die-2">
-                <div class="die-inner">
-                  <span class="die-face-label">W12 #2</span>
-                  <span class="die-val" id="die-2-val">6</span>
-                </div>
-              </div>
-              <!-- Gleichheitszeichen & Summe -->
-              <div class="dice-equals">=</div>
-              <div class="dice-total-badge" id="dice-total-box">
-                <span class="total-label">SUMME</span>
-                <span class="total-val" id="dice-total-val">13</span>
-              </div>
-            </div>
-
-            <!-- Roll Button -->
-            <div class="dice-action-wrap">
-              <button type="button" id="roll-action-btn" class="btn-primary btn-roll-dice">
-                <span class="roll-icon">🎲</span>
-                <span>2W12 jetzt rollen lassen</span>
+              <button
+                type="button"
+                class="atlas-switch-btn"
+                data-map-key="balurea"
+                data-map-src="assets/balurea_avesmaps_full.jpg"
+                data-map-alt="Kontinentalkarte: Ganz Balurea mit West-Balurea, Ost-Balurea, Großer Klamm, Nordkamm, Kappland, Hedron-Massiv und Farinor"
+                data-map-title="Kontinentalkarte: Ganz Balurea (~2.800 km)"
+                data-map-scale="Gesamtkontinent · 250 km entsprechen ca. 8 Tagesreisen"
+                data-map-caption="Das vollständige Kontinental-Relief von Balurea: Die gewaltige Meeresschlucht der Großen Klamm samt der Großen Klamm-Insel trennt West-Balurea (Westkamm, Nordkamm, Herzogtum Kappland) von Ost-Balurea mit dem Wald der Stille, dem schroffen Hedron-Massiv und den südöstlichen Handelsreichen Warodron, Farinor und Denalir."
+                aria-pressed="false"
+              >
+                <span class="switch-icon">🌍</span>
+                <span>Kontinentalkarte: Ganz Balurea</span>
               </button>
             </div>
+
+            <button type="button" class="btn-secondary btn-sm atlas-zoom-trigger" id="atlas-zoom-btn" title="Aktuelle Karte in voller Auflösung betrachten">
+              🔍 Vollbild-Karte öffnen
+            </button>
           </div>
 
-          <!-- Die 3 Verteidigungs-Beispiele (8, 12, 14) mit Erfolgsgraden -->
-          <div class="defense-eval-grid">
-            <!-- Beispiel 1: Verteidigung 8 -->
-            <div class="defense-card" id="def-card-8">
-              <div class="defense-card-header">
-                <span class="def-target-badge">VT 8</span>
-                <h4>Leichte Deckung</h4>
-              </div>
-              <p class="def-desc">Geringer Schutz / unvorsichtiger Bandit</p>
-              <div class="def-outcome-box" id="outcome-8">
-                <div class="outcome-status is-hit">✅ Probe Gelingt</div>
-                <div class="outcome-margin">Wurf 13 vs VT 8 (Differenz: +5)</div>
-                <div class="outcome-eg">
-                  <span class="eg-number">+1</span>
-                  <span class="eg-text">Erfolgsgrad (EG)</span>
-                </div>
-                <div class="outcome-hint">Voller Treffer + spürbare Zusatzwirkung</div>
-              </div>
+          <figure class="atlas-stage">
+            <div class="atlas-stage-meta">
+              <h3 id="atlas-map-title">Detailkarte: Herzogtum Kappland &amp; Insel Runtla</h3>
+              <span class="atlas-scale-badge" id="atlas-map-scale">Südwest-Balurea · Hügellande, Lichtwacht &amp; Grenzstraße</span>
             </div>
 
-            <!-- Beispiel 2: Verteidigung 12 -->
-            <div class="defense-card is-primary" id="def-card-12">
-              <div class="defense-card-header">
-                <span class="def-target-badge target-gold">VT 12</span>
-                <h4>Standard-Verteidigung</h4>
-              </div>
-              <p class="def-desc">Geübter Stadtwächter mit Rundschild</p>
-              <div class="def-outcome-box" id="outcome-12">
-                <div class="outcome-status is-hit">✅ Probe Gelingt</div>
-                <div class="outcome-margin">Wurf 13 vs VT 12 (Differenz: +1)</div>
-                <div class="outcome-eg">
-                  <span class="eg-number">0</span>
-                  <span class="eg-text">Erfolgsgrade (EG)</span>
-                </div>
-                <div class="outcome-hint">Regulärer Treffer (volle Grundwirkung)</div>
-              </div>
+            <div class="atlas-canvas-wrap" id="atlas-canvas-wrap" role="button" tabindex="0" aria-label="Karte in voller Auflösung öffnen">
+              <img
+                src="assets/kappland_avesmaps_lore.jpg"
+                alt="Detailkarte: Herzogtum Kappland, Hügellande, Altenstein, Lichtwacht, Zum Gebrochenen Joch und Insel Runtla"
+                id="atlas-map-img"
+                class="atlas-map-img"
+              >
+              <span class="atlas-click-hint">🔍 Klicken für Großansicht</span>
             </div>
 
-            <!-- Beispiel 3: Verteidigung 14 -->
-            <div class="defense-card" id="def-card-14">
-              <div class="defense-card-header">
-                <span class="def-target-badge target-blood">VT 14</span>
-                <h4>Schwere Panzerung</h4>
-              </div>
-              <p class="def-desc">Inquisitions-Ritter / befestigter Elite-Boss</p>
-              <div class="def-outcome-box" id="outcome-14">
-                <div class="outcome-status is-miss">❌ Abgewehrt</div>
-                <div class="outcome-margin">Wurf 13 vs VT 14 (Differenz: -1)</div>
-                <div class="outcome-eg">
-                  <span class="eg-number">0</span>
-                  <span class="eg-text">Erfolgsgrade</span>
-                </div>
-                <div class="outcome-hint">Klinge gleitet am gehärteten Stahl ab</div>
-              </div>
-            </div>
+            <figcaption class="atlas-caption" id="atlas-map-caption">
+              Die südwestliche Grenzmark von West-Balurea: Von der Stapelrechts-Stadt Altenstein in den windigen Hügellanden zieht sich die befestigte Höhenstraße über das Ordensstift Lichtwacht bis zum Wehrgasthof »Zum Gebrochenen Joch« am östlichen Flussübergang — während draußen im offenen Meer die Felseninsel Runtla wacht.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- ========================================================
+             UNTERBEREICH #regionen: 4 KLICKBARE SCHAUPLATZ-KARTEN
+             (Reiner Spieler-Fluff — 0 % geheimes Spielleiter-Wissen!)
+             ======================================================== -->
+        <div class="regions-subblock" id="regionen">
+          <div class="regions-subhead">
+            <p class="section-kicker">Regionen &amp; Schauplätze · Reine Reisenden-Chronik</p>
+            <h3>Vier Wegmarken zwischen Küstendunst und Hochgebirge</h3>
+            <p class="section-lead">
+              Klicke auf eine Schauplatz-Karte, um die passende Reliefkarte im Atlas aufzuschlagen und den Reisebericht zu vertiefen — rein aus Sicht der Reisenden in Balurea, garantiert frei von geheimem Spielleiter-Meisterwissen.
+            </p>
           </div>
 
-          <!-- Auritan Erfolgsgrad-Erklärung -->
-          <div class="simulator-rule-banner">
-            <span class="rule-icon">⚖️</span>
-            <div class="rule-content">
-              <strong>Das Auritan-Erfolgsgrad-System:</strong>
-              Eine Probe gelingt, sobald deine 2W12-Summe die Verteidigung erreicht oder übertrifft. 
-              Pro volle <strong>4 Punkte Überhang</strong> (Differenz ≥ 4, 8, 12...) erzielst du <strong>+1 zusätzlichen Erfolgsgrad (EG)</strong>, der Bonuseffekte, Durchschlag oder Zusatzschaden freischaltet.
+          <div class="regions-grid">
+            <!-- Karte 1: Wehrgasthof »Zum Gebrochenen Joch« -->
+            <article class="region-card is-selected" data-region-card data-target-map="kappland" tabindex="0" aria-expanded="true">
+              <div class="region-card-top">
+                <span class="region-tag tag-gold">Herzogtum Kappland · Grenzstraße</span>
+                <span class="region-map-indicator">📍 Auf Karte: Kappland</span>
+              </div>
+              <h4>Wehrgasthof »Zum Gebrochenen Joch« (Kappland)</h4>
+              <p class="region-summary">
+                Ummauertes Gehöft mit wehrhaftem Torhaus, rußgeschwärzter Hofschmiede und warmem Herdfeuer an der regennassen Handelsstraße — letzter sicherer Rastplatz für Fuhrwerke, Botenreiter und Grenzgänger vor den raueren Flussfurten im Osten.
+              </p>
+              <div class="region-detail-box">
+                <p>
+                  <strong>Aus den Berichten der Fuhrleute:</strong> Sobald die Dämmerung über die feuchten Senken kriecht, fallen die eisenbeschlagenen Eichenflügel ins Schloss. Im gepflasterten Innenhof klingen Hufeisen auf dem Amboss, während unter dem rauchgeschwärzten Gebälk der Schankstube Gersteneintopf, dunkles Dünnbier und Nachrichten von der Straße Richtung Lichtwacht geteilt werden.
+                </p>
+              </div>
+
+              <!-- Dezente Spieltisch-Brückenbox -->
+              <div class="spieltisch-bridge-box">
+                <span class="spieltisch-bridge-title">🎲 Diesen Schauplatz am eigenen Tisch erleben:</span>
+                <div class="spieltisch-bridge-links">
+                  <a href="https://baalphemor-gaming.de/hoerbuecher/auritan/" target="_blank" rel="noopener" class="bridge-chip-link">
+                    🎧 Hörbuch Band I anhören ↗
+                  </a>
+                  <a href="https://baalphemor-gaming.de/shop/" target="_blank" rel="noopener" class="bridge-chip-link">
+                    🎲 5E-Starter &amp; Spielhilfen im Shop (Joch-Bausatz folgt zum Kickstarter) ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Karte 2: Altenstein & Altensteiner Hafen am Nebelfjord -->
+            <article class="region-card" data-region-card data-target-map="kappland" tabindex="0" aria-expanded="false">
+              <div class="region-card-top">
+                <span class="region-tag">Hügellande &amp; Westküste</span>
+                <span class="region-map-indicator">📍 Auf Karte: Kappland</span>
+              </div>
+              <h4>Altenstein &amp; Altensteiner Hafen am Nebelfjord</h4>
+              <p class="region-summary">
+                Binnenstadt mit altem Stapelrecht im windigen Hügelland von Kappland und der eine Tagesreise entfernte Fjordhafen mit Blick durch den dichten Küstendunst hinüber nach Insel Runtla.
+              </p>
+              <div class="region-detail-box">
+                <p>
+                  <strong>Aus den Berichten der Kaufleute:</strong> Hinter den grauen Schieferdächern und Waaghäusern Altensteins müssen durchziehende Karawanen ihre Fracht nach altem Herzogbrief feilbieten. Wer dem Karrenweg eine Tagesreise westwärts an die Gezeitenkante folgt, erreicht die salzverkrusteten Kais am Nebelfjord, wo Nebelhörner durch das Zwielicht hallen.
+                </p>
+              </div>
+              <button type="button" class="region-focus-btn" data-focus-map="kappland">
+                🧭 Im Kappland-Atlas fokussieren &amp; Reisebericht lesen
+              </button>
+            </article>
+
+            <!-- Karte 3: Insel Runtla & Ordensstift Lichtwacht -->
+            <article class="region-card" data-region-card data-target-map="kappland" tabindex="0" aria-expanded="false">
+              <div class="region-card-top">
+                <span class="region-tag">Grauwasser &amp; Höhenstraße</span>
+                <span class="region-map-indicator">📍 Auf Karte: Kappland</span>
+              </div>
+              <h4>Insel Runtla &amp; Ordensstift Lichtwacht</h4>
+              <p class="region-summary">
+                Windgepeitschte Felseninsel draußen vor der Westküste und die wachsamen Grenzwächter des Ordensstifts Lichtwacht entlang des Grauwassers und der nördlichen Passwege.
+              </p>
+              <div class="region-detail-box">
+                <p>
+                  <strong>Aus den Berichten der Küstenfahrer:</strong> Nur erfahrene Lotsen steuern ihre Boote durch die Brecher vor Runtlas steilen Basaltklippen. Auf dem Festland erhebt sich an der Scheitelhöhe der großen Handelsstraße das strenge Gemäuer von Lichtwacht — ein Ort karger Disziplin, wacher Signalfeuer und geschworener Grenzwacht.
+                </p>
+              </div>
+              <button type="button" class="region-focus-btn" data-focus-map="kappland">
+                🧭 Im Kappland-Atlas fokussieren &amp; Reisebericht lesen
+              </button>
+            </article>
+
+            <!-- Karte 4: Hedron-Massiv, Große Klamm & Südost-Reiche -->
+            <article class="region-card" data-region-card data-target-map="balurea" tabindex="0" aria-expanded="false">
+              <div class="region-card-top">
+                <span class="region-tag tag-continent">Ost-Balurea &amp; Meeresschlucht</span>
+                <span class="region-map-indicator">🌍 Schaltet um: Ganz Balurea</span>
+              </div>
+              <h4>Hedron-Massiv, Große Klamm &amp; Südost-Reiche</h4>
+              <p class="region-summary">
+                Schroffe Hochgebirgspässe im fernen Südosten, die tiefe Meeresschlucht der Großen Klamm im Herzen des Kontinents und die stolzen Handelsstädte von Warodron, Farinor und Denalir.
+              </p>
+              <div class="region-detail-box">
+                <p>
+                  <strong>Aus den Berichten der Fernhändler:</strong> Wer die reißenden Strömungen der Großen Klamm nahe der Großen Klamm-Insel überwindet, blickt auf Ost-Balurea: Vom stillen Waldgürtel im Norden zieht sich die alte Karawanenroute südwärts in die eisigen Felskämme des Hedron-Massivs bei Warodron, ehe sie zu den Märkten Farinors und den Hafenmolen von Denalir hinabsteigt.
+                </p>
+              </div>
+              <button type="button" class="region-focus-btn" data-focus-map="balurea">
+                🌍 Auf Kontinentalkarte Ganz Balurea zeigen &amp; lesen
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEKTION #voelker: VÖLKER, WELTGESETZE & BRÜCKENSCHLAG
+         ======================================================== -->
+    <section class="voelker-section" id="voelker">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-kicker">Völker, Naturkunde &amp; Spieltisch-Brücke</p>
+          <h2>Mächte und Weltgesetze von Balurea</h2>
+          <p class="section-lead">
+            Von schwurgebundenen Belagerungs-Hünen in genietetem Kesselstahl bis zum kalt glimmenden Rohmagie-Kondensat unter den alten Gebirgskämmen.
+          </p>
+        </div>
+
+        <div class="lore-pillars-grid">
+          <!-- Säule 1: Die Hogrur -->
+          <article class="lore-pillar-card">
+            <div class="lore-pillar-badge">Volk &amp; Eidgemeinschaft · 2,70–2,90 m</div>
+            <h3>Die Hogrur &amp; ihr Schwur-Tross</h3>
+            <p>
+              Mit einer Schulterhöhe von <strong>2,70 bis 2,90 Metern</strong> überragen die <strong>Hogrur</strong> jeden menschlichen Schildwall. Gehüllt in vernietete <strong>Kesselblech-Rüstung</strong> und ausgerüstet mit ihrem wuchtigen <strong>Dreilauf-Geschütz</strong>, gelten sie auf ganz Balurea als unerschütterliche Belagerungs-Hünen.
+            </p>
+            <p>
+              Doch kein Hogrur zieht jemals als einsamer Söldner über die Pässe: Jeder Hüne ist eingebunden in einen <strong>lebenslangen Schwur-Tross</strong> aus kleineren Schildknechten, Richtschützen und Zeugmeistern. Gemeinsam warten sie die schweren Rohre, hüten den Pulverwagen und stehen im Gefecht füreinander ein, bis der letzte Bolzen verschossen ist.
+            </p>
+            <div class="lore-pillar-footer">
+              <a href="https://baalphemor-gaming.de/shop/?ref=hogrur" target="_blank" rel="noopener" class="lore-bridge-btn">
+                <span>🛡️ Hogrur-Miniaturen &amp; Spieltisch-Assets auf BAALPHEMOR GAMING ↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Säule 2: Oktart-Steine & Spektral-Vitriol -->
+          <article class="lore-pillar-card is-vitriol">
+            <div class="lore-pillar-badge badge-vitriol">Arkane Geologie · Wandernde Kraftlinien</div>
+            <h3>Oktart-Steine &amp; Spektral-Vitriol</h3>
+            <p>
+              Magie ist auf Balurea kein leichtfertiges Handwerk, sondern eine raue Naturgewalt: Tief im Gestein verlagern sich unsichtbare <strong>Kraftlinien</strong> langsam über Jahrzehnte und Jahrhunderte hinweg. Wo sich ihre Strömung an Verwerfungen staut, wachsen kantige, dunkel geäderte <strong>Oktart-Steine</strong> im Fels heran.
+            </p>
+            <p>
+              Entlang dieser Adern sammelt sich in tiefen Stollen und alten Gewölben ein schweres, <strong>türkisgrün schimmerndes Rohmagie-Kondensat</strong> — das <strong>Spektral-Vitriol</strong>. In bleigefassten Laternen und alchemistischen Essenzen birgt es gewaltige Macht, doch seine kalte Strahlung lässt Kompassnadeln tanzen und fordert von jedem ungeschützten Geist seinen Tribut.
+            </p>
+            <div class="lore-pillar-footer">
+              <a href="https://baalphemor-gaming.de/regeln/" target="_blank" rel="noopener" class="lore-bridge-btn is-vitriol-btn">
+                <span>⚖️ Weltgesetze &amp; 2W12-Regeln auf BAALPHEMOR GAMING ↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Großes Brücken-Banner (assets/bridge_spieltisch_preview.jpg) -->
+        <div class="bridge-banner-card">
+          <div class="bridge-banner-media">
+            <img
+              src="assets/bridge_spieltisch_preview.jpg"
+              alt="Vom Pergament-Weltatlas zum beleuchteten Spieltisch mit 3D-Torhaus, Charakter-Tokens und 2W12-Würfeln"
+              class="bridge-banner-img"
+            >
+          </div>
+          <div class="bridge-banner-content">
+            <span class="bridge-kicker">Vom Chronik-Pergament an deinen Spieltisch</span>
+            <h3>Die Brücke zu Regeln, VTT &amp; 3D-Gelände</h3>
+            <p>
+              <strong>Auritan.de</strong> bewahrt die reine Geschichte und Atmosphäre von Balurea. Alle Würfelregeln (<strong>2W12</strong> &amp; offene <strong>5E</strong>-Spielhilfen), spielfertigen VTT-Karten, 3D-Druck-Gebäude und das kommende Spiel findest du gebündelt auf unserem zentralen Portal:
+            </p>
+            <div class="bridge-banner-actions">
+              <a href="https://baalphemor-gaming.de/regeln/" target="_blank" rel="noopener" class="btn-primary">
+                <span>2W12-Regeln &amp; Würfel-Simulator testen ↗</span>
+              </a>
+              <a href="https://baalphemor-gaming.de/shop/" target="_blank" rel="noopener" class="btn-secondary">
+                <span>Zum 2D- &amp; 3D-Asset-Shop ↗</span>
+              </a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Welt & Wiki Teaser -->
-    <section class="hub-preview-section" id="welt">
+    <!-- ========================================================
+         SEKTION #chroniken: HÖRBÜCHER, ARCHIV & DEPESCHE
+         ======================================================== -->
+    <section class="chroniken-section" id="chroniken">
       <div class="section-container">
         <div class="section-header">
-          <p class="section-kicker">Hintergrundwelt & Lore</p>
-          <h2>Die Schatten von Auritan</h2>
-          <p class="section-lead">Eine Welt gezeichnet von uraltem Verfall, fanatischer Inquisition und vergessenen Katakomben.</p>
+          <p class="section-kicker">Vertonte Überlieferung &amp; Archiv</p>
+          <h2>Hörbücher aus Balurea &amp; Chronik-Status</h2>
+          <p class="section-lead">
+            Höre in die vertonten Geschichten rund um das Kappland hinein oder sichere dir neue Karten- und Lore-Aufschlüsse über die Balurea-Depesche.
+          </p>
         </div>
 
-        <div class="hub-preview-card">
-          <div class="hub-text">
-            <h3>Zwischen Kaminfeuer und Kerkergruft</h3>
+        <div class="chroniken-grid">
+          <article class="chronik-card">
+            <div class="chronik-badge">🎧 Hörbuch-Reihe · 100 % Original-IP</div>
+            <h3>Die Chroniken von Auritan anhören</h3>
             <p>
-              In der Zuflucht der <em>Taverne zum Goldenen Greif</em> schärfen deine Recken ihre Klingen, studieren verbotene Folianten und heuern Fährtenleser an. 
-              Jenseits der Stadtmauern liegt Auritan: Ein vom Wahnsinn zerrüttetes Reich, in dem jede Expedition die letzte sein kann.
+              Begleite Reisende, Wachleute und Gezeichnete durch regennasse Nächte im Wehrgasthof »Zum Gebrochenen Joch«, entlang des Nebelfjords und in die Grenzmarken von Kappland. Im Hörbuch-Verzeichnis auf <strong>BAALPHEMOR GAMING</strong> findest du alle erschienenen Bände und Kapitel mit Stimmungs-Filter.
             </p>
-            
-            <div class="wiki-action-block">
+            <div class="chronik-actions">
+              <a href="https://baalphemor-gaming.de/hoerbuecher/auritan/" target="_blank" rel="noopener" class="btn-primary btn-sm">
+                <span>🎧 Zu den Auritan-Hörbüchern ↗</span>
+              </a>
+              <a href="#depesche" class="btn-secondary btn-sm">
+                <span>📬 Neue Folgen per Depesche erhalten ↑</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="chronik-card">
+            <div class="chronik-badge">📜 Enzyklopädie &amp; Ausblick</div>
+            <h3>Erweiterte Ordens-Archive &amp; Das Spiel Auritan</h3>
+            <p>
+              Neben den frei zugänglichen Reiseberichten und Karten hier auf <strong>auritan.de</strong> wächst im Hintergrund das große Online-Kompendium zu Fraktionen, Bestiarium und historischen Zeitaltern — abgestimmt auf das kommende Dark-Fantasy-Spiel <strong>Auritan</strong>.
+            </p>
+            <div class="chronik-actions">
               <button type="button" class="btn-wiki-locked" id="wiki-teaser-btn">
-                <span class="lock-icon">🔒</span>
-                <span>Welten-Kompendium & Wiki</span>
-                <span class="locked-tag">In Kürze verfügbar</span>
+                <span class="lock-icon">📜</span>
+                <span>Status der tiefen Ordens-Archive</span>
               </button>
-              <p class="wiki-subtext">Die Schreiber der Inquisition versiegeln derzeit die Archive. Das vollständige Online-Wiki öffnet pünktlich zum Start der Closed Alpha.</p>
+              <a href="https://baalphemor-gaming.de/auritan/" target="_blank" rel="noopener" class="btn-secondary btn-sm">
+                <span>🎮 Spiel-Vorstellung Auritan ↗</span>
+              </a>
             </div>
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- BAALPHEMOR GAMING Dachmarke & Co-Branding -->
+    <!-- ========================================================
+         BAALPHEMOR GAMING DACHMARKE & CO-BRANDING
+         ======================================================== -->
     <section class="umbrella-section">
       <div class="section-container">
         <div class="umbrella-card">
@@ -377,13 +505,12 @@
             </a>
           </div>
           <div class="umbrella-text-col">
-            <div class="umbrella-badge">ZENTRALES SPIELE-PORTAL</div>
-            <h2>Aktueller Fokus: Auritan: Vanguard auf BAALPHEMOR GAMING</h2>
-            <!-- Vorerst ausgeblendet: Grid of Fate, Broadside & Empires (für spätere Phasen bewahrt) -->
+            <div class="umbrella-badge">ZENTRALES SPIELE- &amp; TISCH-PORTAL</div>
+            <h2>Regelwerk, Spieltisch-Welten &amp; das Spiel Auritan auf BAALPHEMOR GAMING</h2>
             <p>
-              Unter dem Dach von <strong>BAALPHEMOR GAMING</strong> konzentriert sich unsere aktuelle Entwicklung voll auf <strong>Auritan: Vanguard</strong> — heldenzentrierte Echtzeitstrategie & Vorhut-Erkundung in den Schatten von <strong>Auritan</strong>. Alle Neuigkeiten, Mitwirkungs-Möglichkeiten (u. a. 3D-Rigging) und die Playtester-Vormerkung findest du auf unserem zentralen Portal.
+              Unter dem Dach von <strong>BAALPHEMOR GAMING</strong> bündeln wir unsere gesamte Entwicklung rund um <strong>Auritan</strong>: den interaktiven 2W12-Proben-Simulator, offene 5E-Quellenhefte, Foundry- &amp; Owlbear-VTT-Schauplätze, druckfertige 28mm-Gebäude sowie alle Meilensteine zum kommenden Videospiel <strong>Auritan</strong>.
             </p>
-            <div class="umbrella-actions" style="display:flex; gap:12px; flex-wrap:wrap;">
+            <div class="umbrella-actions">
               <a href="https://baalphemor-gaming.de" target="_blank" rel="noopener" class="btn-primary">
                 Spiele-Portal baalphemor-gaming.de öffnen ➔
               </a>
@@ -406,7 +533,7 @@
           <span class="footer-brand-title">AURITAN</span>
         </div>
         <p class="footer-tagline">
-          Das Dark-Fantasy-Universum & Rollenspiel von Michael Stahlschmidt.
+          Die Welt von Balurea — Offizielle Lore- &amp; Weltkarten-Präsenz von Michael Stahlschmidt.
         </p>
         <div class="footer-powered">
           <img src="assets/balphemor_shield.png" alt="BAALPHEMOR Shield" class="footer-shield-mini">
@@ -415,33 +542,35 @@
       </div>
 
       <div class="footer-col">
-        <h4>Navigation</h4>
+        <h4>Chronik &amp; Brücke</h4>
         <ul class="footer-nav">
-          <li><a href="#features">Universum</a></li>
-          <li><a href="#simulator">2W12-Probe</a></li>
-          <li><a href="#welt">Welt Auritan</a></li>
-          <li><a href="#" class="open-wiki-modal-link">Welten-Wiki (Status)</a></li>
-          <li><a href="#alpha">Tester & Newsletter</a></li>
+          <li><a href="#atlas">Weltkarte Balurea</a></li>
+          <li><a href="#regionen">Regionen &amp; Schauplätze</a></li>
+          <li><a href="#voelker">Völker &amp; Mächte</a></li>
+          <li><a href="#chroniken">Hörbücher &amp; Depesche</a></li>
+          <li><a href="https://baalphemor-gaming.de/regeln/" target="_blank" rel="noopener">2W12-Regeln &amp; Simulator ↗</a></li>
+          <li><a href="https://baalphemor-gaming.de/shop/" target="_blank" rel="noopener">2D- &amp; 3D-Asset-Shop ↗</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Rechtliches & Compliance</h4>
+        <h4>Rechtliches &amp; Compliance</h4>
         <ul class="footer-nav">
           <li><a href="impressum/" class="modal-trigger" data-modal="modal-impressum">Impressum (§ 5 DDG)</a></li>
           <li><a href="datenschutz/" class="modal-trigger" data-modal="modal-datenschutz">Datenschutzerklärung (DSGVO)</a></li>
-          <li><a href="#" class="modal-trigger" data-modal="modal-disclaimer">Haftungsausschluss & Disclaimer</a></li>
-          <li><a href="#" class="modal-trigger" data-modal="modal-wiki-notice">Pre-Alpha Entwicklungsstatus</a></li>
-          <li><a href="#" id="open-cookie-settings-btn">🍪 Cookie-Einstellungen</a></li>
+          <li><a href="#modal-disclaimer" class="modal-trigger" data-modal="modal-disclaimer">Haftungsausschluss &amp; Urheberrecht</a></li>
+          <li><a href="#modal-wiki-notice" class="modal-trigger" data-modal="modal-wiki-notice">Archiv- &amp; Entwicklungsstatus</a></li>
+          <li><a href="#cookie-banner" id="open-cookie-settings-btn">🍪 Cookie-Einstellungen</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Community & Portal</h4>
-        <p class="footer-subtext">Folge den Fortschritten und entdecke alle Spiele auf BAALPHEMOR GAMING:</p>
+        <h4>Portal &amp; Kanäle</h4>
+        <p class="footer-subtext">Entdecke alle Regeln, Hörbücher und Spieltisch-Releases auf BAALPHEMOR GAMING:</p>
         <div class="footer-social-links">
-          <a href="https://www.baalphemor.de/discord/?world=gaming&amp;from=auritan.de" target="_blank" rel="noopener noreferrer" class="footer-pill-link footer-pill-discord">🛡️ Beitritt zur Discord Community anfragen</a>
           <a href="https://baalphemor-gaming.de" target="_blank" rel="noopener" class="footer-pill-link">🎮 baalphemor-gaming.de</a>
+          <a href="https://baalphemor-gaming.de/hoerbuecher/auritan/" target="_blank" rel="noopener" class="footer-pill-link">🎧 Auritan-Hörbücher</a>
+          <a href="https://www.patreon.com/baalphemor" target="_blank" rel="noopener" class="footer-pill-link">⭐ patreon.com/baalphemor</a>
           <a href="https://www.baalphemor.de" target="_blank" rel="noopener" class="footer-pill-link">🌐 www.baalphemor.de</a>
           <a href="https://facebook.com/AuritanRPG" target="_blank" rel="noopener" class="footer-pill-link">Facebook (@AuritanRPG)</a>
           <a href="https://instagram.com/auritan_rpg" target="_blank" rel="noopener" class="footer-pill-link">Instagram (@auritan_rpg)</a>
@@ -451,13 +580,13 @@
 
     <div class="footer-bottom">
       <div class="footer-bottom-inner">
-        <p>AURITAN © 2026 Michael Stahlschmidt · Alle Rechte vorbehalten · <a href="impressum/">Impressum</a> · <a href="datenschutz/">Datenschutzerklärung</a> · Auritan.de ist eine offizielle Präsenz von BAALPHEMOR GAMING (<a href="https://baalphemor-gaming.de" target="_blank" rel="noopener">baalphemor-gaming.de</a> / <a href="https://www.baalphemor.de" target="_blank" rel="noopener">www.baalphemor.de</a>).</p>
+        <p>AURITAN &amp; BALUREA © 2026 Michael Stahlschmidt · Alle Rechte vorbehalten · <a href="impressum/">Impressum</a> · <a href="datenschutz/">Datenschutzerklärung</a> · Auritan.de ist die offizielle Welten- &amp; Lore-Präsenz von BAALPHEMOR GAMING (<a href="https://baalphemor-gaming.de" target="_blank" rel="noopener">baalphemor-gaming.de</a> / <a href="https://www.baalphemor.de" target="_blank" rel="noopener">www.baalphemor.de</a>).</p>
       </div>
     </div>
   </footer>
 
   <!-- ========================================================
-       MODALS: RECHTLICHE TEXTE & STATUS
+       MODALS: RECHTLICHE TEXTE, ARCHIV-STATUS & KARTEN-VOLLBILD
        ======================================================== -->
 
   <!-- Modal 1: Impressum -->
@@ -465,10 +594,10 @@
     <div class="modal-card">
       <div class="modal-header">
         <h3 id="modal-impressum-title">Impressum</h3>
-        <button class="modal-close" aria-label="Schließen">&times;</button>
+        <button type="button" class="modal-close" aria-label="Schließen">&times;</button>
       </div>
       <div class="modal-body">
-        <p class="legal-stand" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Stand: 27. Oktober 2026</p>
+        <p class="legal-stand" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Stand: 27. November 2026</p>
         <h4>Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz):</h4>
         <p>
           <strong>Michael Stahlschmidt</strong> (BAALPHEMOR)<br>
@@ -510,10 +639,10 @@
     <div class="modal-card">
       <div class="modal-header">
         <h3 id="modal-datenschutz-title">Datenschutzerklärung (DSGVO)</h3>
-        <button class="modal-close" aria-label="Schließen">&times;</button>
+        <button type="button" class="modal-close" aria-label="Schließen">&times;</button>
       </div>
       <div class="modal-body">
-        <p class="legal-stand" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Stand: 27. Oktober 2026 · Informationen gemäß Art. 13 & 14 DSGVO</p>
+        <p class="legal-stand" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Stand: 27. November 2026 · Informationen gemäß Art. 13 &amp; 14 DSGVO</p>
 
         <h4>1. Verantwortlicher</h4>
         <p>
@@ -524,39 +653,33 @@
           E-Mail: <a href="mailto:info@baalphemor.de">info@baalphemor.de</a>
         </p>
 
-        <h4>2. Hosting & Auslieferung dieser Website</h4>
+        <h4>2. Hosting &amp; Auslieferung dieser Website</h4>
         <p>
-          Diese Pre-Launch-Seite für das Universum <em>Auritan</em> wird über <strong>GitHub Pages</strong> (GitHub, Inc., USA – Teilnahme am EU-US Data Privacy Framework) ausgeliefert; DNS und CDN können über <strong>Cloudflare</strong> (Cloudflare, Inc. / Cloudflare Germany GmbH, München – EU-US Data Privacy Framework) erfolgen.
-          Die interaktive Web-App <em>Auritan</em> wird zusätzlich über <strong>Vercel Inc.</strong> (Covina, CA, USA – EU-US Data Privacy Framework & Standardvertragsklauseln der EU-Kommission) bereitgestellt.
+          Diese Welten- und Chronik-Seite für <em>Auritan</em> wird über <strong>GitHub Pages</strong> (GitHub, Inc., USA – Teilnahme am EU-US Data Privacy Framework) ausgeliefert; DNS und CDN können über <strong>Cloudflare</strong> (Cloudflare, Inc. / Cloudflare Germany GmbH, München – EU-US Data Privacy Framework) erfolgen.
+          Ergänzende Dienste rund um <em>Auritan</em> werden über <strong>Vercel Inc.</strong> (Covina, CA, USA – EU-US Data Privacy Framework &amp; Standardvertragsklauseln der EU-Kommission) bereitgestellt.
           Beim Aufruf werden technisch erforderliche Verbindungs- und Server-Logdaten (z. B. gekürzte IP-Adresse, Zeitpunkt, angeforderte Ressource, Browserkennung) verarbeitet, um Stabilität und Sicherheit zu gewährleisten.
           Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an sicherer Bereitstellung).
         </p>
 
-        <h4>3. Zentrale Warteschlange, Alpha-Vormerkung & Newsletter</h4>
+        <h4>3. Zentrale Warteschlange, Alpha-Vormerkung &amp; Balurea-Depesche</h4>
         <p>
-          Wenn du dich freiwillig vormerkst oder den Newsletter (z. B. „Die Balurea-Depesche“) abonnierst, verarbeiten wir deine E-Mail-Adresse, optional deinen Namen, gewählte Interessensgebiete und die Anmeldequelle über das BAALPHEMOR-Backend (Vercel Serverless & verschlüsselte EU-Datenbank <strong>Upstash Redis</strong>, Upstash, Inc., Region Frankfurt/EU).
+          Wenn du dich freiwillig vormerkst oder den Newsletter („Die Balurea-Depesche“) abonnierst, verarbeiten wir deine E-Mail-Adresse, optional deinen Namen, gewählte Interessensgebiete und die Anmeldequelle über das BAALPHEMOR-Backend (Vercel Serverless &amp; verschlüsselte EU-Datenbank <strong>Upstash Redis</strong>, Upstash, Inc., Region Frankfurt/EU).
           Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung). Widerruf und Abmeldung jederzeit formlos per E-Mail an <a href="mailto:info@baalphemor.de">info@baalphemor.de</a> oder über den Abmeldelink in jedem Newsletter (Art. 7 Abs. 3 DSGVO).
         </p>
 
-        <h4>4. Discord-Community & Einladungs-Warteschlange</h4>
+        <h4>4. Patreon-Unterstützung &amp; SL – Supporter-Liste</h4>
         <p>
-          Unter <a href="https://www.baalphemor.de/discord/" target="_blank" rel="noopener">baalphemor.de/discord/</a> (Bot „Titanenwächter“) kannst du freiwillig eine Beitrittsanfrage zur geschlossenen Discord-Community stellen. Dabei verarbeiten wir Name/Alias, E-Mail-Adresse und gewählte Themenwelt, um nach manueller Freigabe einen persönlichen Einmal-Einladungslink zu versenden.
-          Rechtsgrundlage: Art. 6 Abs. 1 lit. a & b DSGVO. Nach Beitritt zum Discord-Server gelten ergänzend die Datenschutzbestimmungen der Discord Inc. / Discord Netherlands B.V.
+          Bei freiwilliger Unterstützung über Patreon (<a href="https://www.patreon.com/baalphemor" target="_blank" rel="noopener">patreon.com/baalphemor</a>, Patreon Ireland Limited / Patreon, Inc.) erfolgt die Mitgliedschafts- und Zahlungsabwicklung eigenverantwortlich über Patreon nach deren Datenschutzbestimmungen. In unserer zentralen <a href="https://www.baalphemor.de/supporter-liste/" target="_blank" rel="noopener">SL – Supporter-Liste auf baalphemor.de</a> werden Unterstützer standardmäßig anonym als „Supporter“ geführt; eine namentliche Nennung (dort, in den Projekt-Credits oder im YouTube-Abspann) erfolgt ausschließlich auf ausdrücklichen eigenen Wunsch (Opt-in, Art. 6 Abs. 1 lit. a &amp; b DSGVO).
+          Ein Widerruf oder eine Änderung ist jederzeit über die zentrale <a href="https://www.baalphemor.de/contact/" target="_blank" rel="noopener">Kontaktseite auf baalphemor.de</a> möglich.
         </p>
 
-        <h4>5. Patreon-Mitgliedschaften & Loyalitäts-Punkte (LP)</h4>
-        <p>
-          Bei optionaler Verknüpfung oder Unterstützung über Patreon (Patreon Ireland Limited / Patreon, Inc.) verarbeiten wir Unterstützer-Status, kumulierte Loyalitäts-Punkte (LP) zur Berechnung von Treue-Rängen/Rabatten sowie – ausschließlich nach freiwilligem Opt-in – den gewünschten Anzeigenamen für Credits/Ehrentafeln.
-          Rechtsgrundlage: Art. 6 Abs. 1 lit. a & b DSGVO.
-        </p>
-
-        <h4>6. Kein Werbe-Tracking & lokale Speicherung</h4>
+        <h4>5. Kein Werbe-Tracking &amp; lokale Speicherung</h4>
         <p>
           Wir setzen <strong>kein</strong> Google Analytics, <strong>kein</strong> Meta-Pixel und <strong>keine</strong> Profiling-Cookies ein.
           Technisch notwendige lokale Speicherung im Browser (<code>localStorage</code> gemäß § 25 Abs. 2 Nr. 2 TDDDG) dient z. B. deiner Cookie-Einwilligung und der lokalen Zwischenspeicherung einer Vormerkung.
         </p>
 
-        <h4>7. Betroffenenrechte & Aufsichtsbehörde</h4>
+        <h4>6. Betroffenenrechte &amp; Aufsichtsbehörde</h4>
         <p>
           Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21) DSGVO.
           Du hast ferner das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, z. B. bei der <strong>Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW)</strong>, Postfach 20 04 44, 40102 Düsseldorf.
@@ -570,8 +693,8 @@
   <div class="modal-overlay" id="modal-disclaimer" role="dialog" aria-modal="true" aria-labelledby="modal-disclaimer-title">
     <div class="modal-card">
       <div class="modal-header">
-        <h3 id="modal-disclaimer-title">Haftungsausschluss & Urheberrecht</h3>
-        <button class="modal-close" aria-label="Schließen">&times;</button>
+        <h3 id="modal-disclaimer-title">Haftungsausschluss &amp; Urheberrecht</h3>
+        <button type="button" class="modal-close" aria-label="Schließen">&times;</button>
       </div>
       <div class="modal-body">
         <h4>Haftung für Inhalte</h4>
@@ -581,45 +704,62 @@
 
         <h4>Haftung für Links</h4>
         <p>
-          Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.
+          Unser Angebot enthält Links zu externen Websites, insbesondere auf unser zentrales Portal <strong>baalphemor-gaming.de</strong> sowie Angebote Dritter. Für die Inhalte verlinkter Seiten Dritter ist stets der jeweilige Anbieter oder Betreiber verantwortlich.
         </p>
 
-        <h4>Urheberrecht</h4>
+        <h4>Urheberrecht (100 % Original-IP)</h4>
         <p>
-          Die durch Michael Stahlschmidt (BAALPHEMOR) erstellten Inhalte, 3D-Modelle, Grafiken, Texte, Regelsysteme und Spielkonzepte auf diesen Seiten unterliegen dem deutschen Urheberrecht. Alle Rechte vorbehalten.
+          Die Welt <em>Auritan</em>, der Kontinent <em>Balurea</em> sowie sämtliche durch Michael Stahlschmidt (BAALPHEMOR) erstellten Karten, 3D-Modelle, Grafiken, Hörbücher, Texte, Regelsysteme und Spielkonzepte unterliegen dem deutschen Urheberrecht. Alle Rechte vorbehalten.
         </p>
       </div>
     </div>
   </div>
 
-  <!-- Modal 4: Pre-Alpha Status & Wiki-Hinweis -->
+  <!-- Modal 4: Archiv- & Entwicklungsstatus -->
   <div class="modal-overlay" id="modal-wiki-notice" role="dialog" aria-modal="true" aria-labelledby="modal-wiki-notice-title">
     <div class="modal-card">
       <div class="modal-header">
-        <h3 id="modal-wiki-notice-title">📜 Archive von Auritan versiegelt</h3>
-        <button class="modal-close" aria-label="Schließen">&times;</button>
+        <h3 id="modal-wiki-notice-title">📜 Tiefe Ordens-Archive von Balurea</h3>
+        <button type="button" class="modal-close" aria-label="Schließen">&times;</button>
       </div>
       <div class="modal-body">
         <div style="text-align: center; margin-bottom: 20px;">
           <img src="assets/auritan_logo.png" alt="Auritan Siegel" style="width: 80px; filter: drop-shadow(0 0 10px rgba(232, 194, 122, 0.5));">
         </div>
         <p>
-          <strong>Halt ein, Wanderer!</strong> Die Folianten und Chroniken der Inquisition werden derzeit von den Archivaren überarbeitet.
+          <strong>Willkommen in den Chroniken, Reisender!</strong> Auf <em>auritan.de</em> findest du bereits den interaktiven Weltatlas von Balurea, die Grenzmark Kappland sowie die wichtigsten Überlieferungen ohne Spielleiter-Spoiler.
         </p>
         <p>
-          Das offizielle <strong>Online-Kompendium & Welten-Wiki</strong> zu Klassen (Gideon, Gauner, Kriegshunde), Fraktionen, Talentbäumen, Bestiarium und der Geschichte von Auritan wird pünktlich zum Start der <strong>Closed Alpha</strong> freigeschaltet.
+          Die vertieften Folianten zu allen historischen Zeitaltern, Ordenshäusern und Kreaturen werden Schritt für Schritt zusammen mit neuen Hörbuch-Kapiteln und der Entwicklung des Spiels <strong>Auritan</strong> (frühe Alpha ab 2027) erweitert.
         </p>
         <p style="margin-top: 16px;">
-          Trage dich in die Vormerkung ein (mit einer frühen Alpha ist ab 2027 zu rechnen), um als einer der Ersten Zugriff auf die Archive zu erhalten.
+          Trage dich in die <strong>Balurea-Depesche</strong> ein oder wirf schon jetzt einen Blick auf die 2W12-Regeln auf <strong>BAALPHEMOR GAMING</strong>:
         </p>
-        <div style="text-align:center; margin-top:24px; display:flex; flex-direction:column; align-items:center; gap:10px;">
-          <a href="#alpha" class="btn-primary modal-action-btn">Jetzt vormerken ➔</a>
-          <a href="https://www.baalphemor.de/discord/?world=gaming&amp;from=auritan.de" target="_blank" rel="noopener noreferrer" class="btn-discord-request">
-            <span class="discord-btn-shield">🛡️</span>
-            <span>Beitritt zur Discord Community anfragen</span>
-            <span class="btn-arrow">➔</span>
-          </a>
+        <div style="text-align:center; margin-top:24px; display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+          <a href="#depesche" class="btn-primary modal-action-btn">Zur Balurea-Depesche ↑</a>
+          <a href="https://baalphemor-gaming.de/regeln/" target="_blank" rel="noopener" class="btn-secondary">Zu den 2W12-Regeln ↗</a>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5: Karten-Vollbild-Ansicht -->
+  <div class="modal-overlay modal-map-lightbox" id="modal-map-zoom" role="dialog" aria-modal="true" aria-labelledby="modal-map-zoom-title">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <h3 id="modal-map-zoom-title">Detailkarte: Herzogtum Kappland &amp; Insel Runtla</h3>
+        <button type="button" class="modal-close" aria-label="Schließen">&times;</button>
+      </div>
+      <div class="modal-body modal-map-body">
+        <img
+          src="assets/kappland_avesmaps_lore.jpg"
+          alt="Karten-Vollbildansicht von Balurea"
+          id="modal-map-zoom-img"
+          class="modal-map-full-img"
+        >
+        <p id="modal-map-zoom-caption" class="modal-map-caption">
+          Die südwestliche Grenzmark von West-Balurea im hochauflösenden Relief.
+        </p>
       </div>
     </div>
   </div>
@@ -630,7 +770,7 @@
   <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie- und Datenschutzeinstellungen">
     <div class="cookie-content">
       <div class="cookie-text">
-        <strong>🍪 Privatsphäre & Transparenz:</strong>
+        <strong>🍪 Privatsphäre &amp; Transparenz:</strong>
         Wir respektieren deine Daten. Diese Seite nutzt ausschließlich technisch notwendige Speicherungen (Speichern deiner Cookie-Wahl sowie lokale Sicherung deiner Vormerkung). Es erfolgt <strong>kein Werbe-Tracking</strong> und keine Weitergabe zu Werbezwecken an Dritte.
         <a href="datenschutz/" class="modal-trigger cookie-link" data-modal="modal-datenschutz">Mehr erfahren</a>
       </div>
@@ -641,6 +781,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261027_dc1"></script>
+  <script src="script.js?v=20261127_fluff1"></script>
 </body>
 </html>
